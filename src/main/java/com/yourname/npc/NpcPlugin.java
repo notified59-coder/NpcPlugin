@@ -58,7 +58,7 @@ public class NpcPlugin extends JavaPlugin {
         // Packet 2: spawn that player's body at your position
         org.bukkit.Location here = viewer.getLocation();
         Location loc = new Location(here.getX(), here.getY(), here.getZ(), here.getYaw(), here.getPitch());
-        packets.sendPacket(viewer, new WrapperPlayServerSpawnEntity(
-                entityId, Optional.of(uuid), EntityTypes.PLAYER, loc, loc.getYaw(), 0, Optional.empty()));
+         packets.sendPacket(viewer, new WrapperPlayServerSpawnEntity(
+           entityId, uuid, EntityTypes.PLAYER, loc, loc.getYaw(), 0, null));
     }
 }
