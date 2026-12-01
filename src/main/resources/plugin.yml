@@ -6,3 +6,6 @@ depend: [packetevents]
 commands:
   hello:
     description: Test command
+  npcspawn:
+    description: Spawn a test NPC
+    usage: /npcspawn <name>
