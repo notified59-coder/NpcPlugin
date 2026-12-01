@@ -1,0 +1,7 @@
+name: NpcPlugin
+version: 1.0
+main: com.yourname.npc.NpcPlugin
+api-version: "26.3"
+commands:
+  hello:
+    description: Test command
